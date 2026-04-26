@@ -1,8 +1,8 @@
-WARNING: AI WAS USED
+# WARNING: AI WAS USED
 
 # It does 100 cps
 
-# Different key outputs not just mouse button
+# Different key outputs not just mouse buttons
 
 # Customisible Hotkey
 
